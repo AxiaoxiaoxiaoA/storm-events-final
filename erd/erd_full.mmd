@@ -1,0 +1,85 @@
+%% NOAA Storm Events database - full attribute ERD (crow's foot)
+%% Every column that is loaded. Matches schema.sql.
+erDiagram
+    episodes    ||--o{ events     : "contains"
+    event_types ||--o{ events     : "classifies"
+    events      ||--o{ fatalities : "causes"
+
+    episodes {
+        INTEGER episode_id            PK
+        TEXT    episode_narrative
+    }
+
+    event_types {
+        INTEGER event_type_id         PK
+        TEXT    event_type_name
+    }
+
+    events {
+        INTEGER event_id              PK
+        INTEGER episode_id            FK
+        INTEGER event_type_id         FK
+        TEXT    state
+        TEXT    state_fips
+        TEXT    cz_type
+        TEXT    cz_fips
+        TEXT    cz_name
+        TEXT    wfo
+        INTEGER begin_yearmonth
+        INTEGER begin_day
+        INTEGER begin_time
+        INTEGER end_yearmonth
+        INTEGER end_day
+        INTEGER end_time
+        TEXT    begin_date_time
+        TEXT    end_date_time
+        TEXT    cz_timezone
+        INTEGER utc_offset_hours
+        INTEGER year
+        TEXT    month_name
+        INTEGER injuries_direct
+        INTEGER injuries_indirect
+        INTEGER deaths_direct
+        INTEGER deaths_indirect
+        REAL    damage_property
+        REAL    damage_crops
+        TEXT    damage_property_raw
+        TEXT    damage_crops_raw
+        TEXT    source
+        REAL    magnitude
+        TEXT    magnitude_type
+        TEXT    flood_cause
+        TEXT    category
+        TEXT    tor_f_scale
+        REAL    tor_length
+        REAL    tor_width
+        TEXT    tor_other_wfo
+        TEXT    tor_other_cz_state
+        TEXT    tor_other_cz_fips
+        TEXT    tor_other_cz_name
+        REAL    begin_range
+        TEXT    begin_azimuth
+        TEXT    begin_location
+        REAL    end_range
+        TEXT    end_azimuth
+        TEXT    end_location
+        REAL    begin_lat
+        REAL    begin_lon
+        REAL    end_lat
+        REAL    end_lon
+        TEXT    event_narrative
+        TEXT    data_source
+    }
+
+    fatalities {
+        INTEGER event_id              PK,FK
+        INTEGER fatality_id           PK
+        INTEGER fat_yearmonth
+        INTEGER fat_day
+        INTEGER fat_time
+        TEXT    fatality_type
+        TEXT    fatality_date
+        INTEGER fatality_age
+        TEXT    fatality_sex
+        TEXT    fatality_location
+    }

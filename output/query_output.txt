@@ -1,0 +1,441 @@
+event_type_name      events  injuries  property_damage  damage_reported
+-------------------  ------  --------  ---------------  ---------------
+Tornado              25215   17739     30368854480.0    21297          
+Excessive Heat       16359   7691      18694200.0       14090          
+Heat                 19345   6266      9835000.0        14191          
+Winter Weather       64538   5784      96933000.0       49500          
+Thunderstorm Wind    292411  4068      7133565420.0     235020         
+Hurricane (Typhoon)  484     2854      71080429000.0    433            
+Lightning            9195    2697      651680900.0      8719           
+Winter Storm         54539   2107      2620191810.0     43896          
+Wildfire             6404    1831      33286689060.0    5050           
+Ice Storm            6014    1514      3169992610.0     4508           
+High Wind            59559   1070      11626592040.0    49493          
+Dense Fog            11881   920       35034000.0       8790           
+Flash Flood          67582   701       87478691000.0    66136          
+Heavy Snow           41465   672       474295670.0      33344          
+Rip Current          1311    558       1000.0           1197           
+event_type_name      events  property_damage
+-------------------  ------  ---------------
+Flash Flood          67582   87478691000.0  
+Hurricane (Typhoon)  484     71080429000.0  
+Wildfire             6404    33286689060.0  
+Tornado              25215   30368854480.0  
+Flood                45025   28946373610.0  
+Hail                 200620  23900823170.0  
+Coastal Flood        3462    21619736890.0  
+Storm Surge/Tide     774     16892283740.0  
+High Wind            59559   11626592040.0  
+Tropical Storm       4354    10385032000.0  
+Thunderstorm Wind    292411  7133565420.0   
+Ice Storm            6014    3169992610.0   
+Winter Storm         54539   2620191810.0   
+Drought              60058   1237717750.0   
+Debris Flow          1856    1166131770.0   
+fatality_location             fatalities
+----------------------------  ----------
+Vehicle/Towed Trailer         3315      
+Unknown                       3213      
+Outside/Open Areas            2692      
+Permanent Home                2141      
+In Water                      1889      
+Mobile/Trailer Home           744       
+Permanent Structure           288       
+Boating                       275       
+Under Tree                    270       
+Other                         249       
+Camping                       118       
+Heavy Equipment/Construction  66        
+Long Span Roof                42        
+Business                      40        
+Church                        23        
+School                        21        
+Ball Field                    21        
+Golfing                       16        
+Boat                          8         
+Telephone                     2         
+event_type_name           fatality_location             fatalities
+------------------------  ----------------------------  ----------
+Astronomical Low Tide     Unknown                       1         
+Astronomical Low Tide     In Water                      1         
+Avalanche                 Outside/Open Areas            282       
+Avalanche                 Vehicle/Towed Trailer         5         
+Avalanche                 Unknown                       3         
+Avalanche                 Long Span Roof                2         
+Avalanche                 Under Tree                    1         
+Avalanche                 Permanent Structure           1         
+Avalanche                 Permanent Home                1         
+Blizzard                  Outside/Open Areas            75        
+Blizzard                  Vehicle/Towed Trailer         48        
+Blizzard                  Permanent Home                30        
+Blizzard                  Unknown                       21        
+Blizzard                  In Water                      3         
+Blizzard                  Other                         2         
+Blizzard                  Under Tree                    1         
+Blizzard                  Permanent Structure           1         
+Blizzard                  Church                        1         
+Coastal Flood             Permanent Home                22        
+Coastal Flood             Unknown                       11        
+Coastal Flood             Outside/Open Areas            9         
+Coastal Flood             In Water                      4         
+Coastal Flood             Vehicle/Towed Trailer         2         
+Coastal Flood             Boating                       2         
+Coastal Flood             Permanent Structure           1         
+Coastal Flood             Other                         1         
+Coastal Flood             Mobile/Trailer Home           1         
+Cold/Wind Chill           Outside/Open Areas            277       
+Cold/Wind Chill           Permanent Home                101       
+Cold/Wind Chill           Unknown                       41        
+Cold/Wind Chill           In Water                      25        
+Cold/Wind Chill           Vehicle/Towed Trailer         14        
+Cold/Wind Chill           Permanent Structure           13        
+Cold/Wind Chill           Other                         6         
+Cold/Wind Chill           Mobile/Trailer Home           5         
+Cold/Wind Chill           Camping                       4         
+Cold/Wind Chill           Boating                       1         
+Debris Flow               Unknown                       66        
+Debris Flow               Permanent Home                13        
+Debris Flow               Outside/Open Areas            8         
+Debris Flow               Vehicle/Towed Trailer         7         
+Debris Flow               Heavy Equipment/Construction  3         
+Debris Flow               Other                         1         
+Dense Fog                 Vehicle/Towed Trailer         149       
+Dense Fog                 Unknown                       19        
+Dense Fog                 Outside/Open Areas            11        
+Dense Fog                 Other                         9         
+Dense Fog                 In Water                      3         
+Dense Fog                 Under Tree                    1         
+Dense Fog                 Boating                       1         
+Dense Smoke               Vehicle/Towed Trailer         1         
+Dense Smoke               Unknown                       1         
+Dust Devil                Outside/Open Areas            2         
+Dust Storm                Vehicle/Towed Trailer         62        
+Dust Storm                Outside/Open Areas            3         
+Dust Storm                Unknown                       1         
+Dust Storm                Other                         1         
+Excessive Heat            Unknown                       1417      
+Excessive Heat            Permanent Home                395       
+Excessive Heat            Outside/Open Areas            378       
+Excessive Heat            Vehicle/Towed Trailer         45        
+Excessive Heat            Permanent Structure           43        
+Excessive Heat            Mobile/Trailer Home           31        
+Excessive Heat            In Water                      25        
+Excessive Heat            Other                         9         
+Excessive Heat            Heavy Equipment/Construction  5         
+Excessive Heat            Camping                       3         
+Excessive Heat            Business                      2         
+Excessive Heat            Ball Field                    2         
+Excessive Heat            Under Tree                    1         
+Excessive Heat            Boating                       1         
+Extreme Cold/Wind Chill   Outside/Open Areas            108       
+Extreme Cold/Wind Chill   Unknown                       60        
+Extreme Cold/Wind Chill   Permanent Home                40        
+Extreme Cold/Wind Chill   Permanent Structure           6         
+Extreme Cold/Wind Chill   Vehicle/Towed Trailer         2         
+Extreme Cold/Wind Chill   Other                         2         
+Extreme Cold/Wind Chill   Mobile/Trailer Home           2         
+Flash Flood               Vehicle/Towed Trailer         574       
+Flash Flood               In Water                      284       
+Flash Flood               Outside/Open Areas            121       
+Flash Flood               Permanent Home                87        
+Flash Flood               Unknown                       56        
+Flash Flood               Camping                       44        
+Flash Flood               Other                         31        
+Flash Flood               Permanent Structure           23        
+Flash Flood               Mobile/Trailer Home           17        
+Flash Flood               Boating                       15        
+Flash Flood               Heavy Equipment/Construction  3         
+Flash Flood               Business                      2         
+Flash Flood               Under Tree                    1         
+Flash Flood               Ball Field                    1         
+Flood                     Vehicle/Towed Trailer         262       
+Flood                     In Water                      157       
+Flood                     Outside/Open Areas            42        
+Flood                     Permanent Home                24        
+Flood                     Unknown                       13        
+Flood                     Boating                       11        
+Flood                     Other                         6         
+Flood                     Heavy Equipment/Construction  6         
+Flood                     Mobile/Trailer Home           3         
+Flood                     Business                      2         
+Flood                     Under Tree                    1         
+Flood                     Permanent Structure           1         
+Flood                     Boat                          1         
+Freezing Fog              Vehicle/Towed Trailer         24        
+Freezing Fog              Outside/Open Areas            1         
+Frost/Freeze              Vehicle/Towed Trailer         4         
+Frost/Freeze              Unknown                       1         
+Hail                      Vehicle/Towed Trailer         12        
+Hail                      Other                         4         
+Hail                      Outside/Open Areas            2         
+Hail                      Unknown                       1         
+Hail                      Permanent Home                1         
+Heat                      Unknown                       855       
+Heat                      Outside/Open Areas            471       
+Heat                      Permanent Home                435       
+Heat                      Vehicle/Towed Trailer         196       
+Heat                      Other                         73        
+Heat                      Permanent Structure           40        
+Heat                      Mobile/Trailer Home           26        
+Heat                      In Water                      18        
+Heat                      Heavy Equipment/Construction  4         
+Heat                      Ball Field                    4         
+Heat                      Camping                       3         
+Heat                      Under Tree                    1         
+Heat                      School                        1         
+Heat                      Church                        1         
+Heat                      Business                      1         
+Heavy Rain                Vehicle/Towed Trailer         93        
+Heavy Rain                In Water                      23        
+Heavy Rain                Outside/Open Areas            17        
+Heavy Rain                Unknown                       6         
+Heavy Rain                Other                         5         
+Heavy Rain                Boating                       3         
+Heavy Rain                Permanent Home                2         
+Heavy Rain                Permanent Structure           1         
+Heavy Rain                Mobile/Trailer Home           1         
+Heavy Rain                Camping                       1         
+Heavy Snow                Vehicle/Towed Trailer         106       
+Heavy Snow                Outside/Open Areas            38        
+Heavy Snow                Permanent Home                9         
+Heavy Snow                Under Tree                    4         
+Heavy Snow                Unknown                       1         
+Heavy Snow                Telephone                     1         
+Heavy Snow                Other                         1         
+Heavy Snow                Long Span Roof                1         
+Heavy Snow                In Water                      1         
+High Surf                 In Water                      152       
+High Surf                 Boating                       37        
+High Surf                 Other                         10        
+High Surf                 Outside/Open Areas            7         
+High Surf                 Boat                          1         
+High Wind                 Permanent Home                73        
+High Wind                 Vehicle/Towed Trailer         72        
+High Wind                 Outside/Open Areas            63        
+High Wind                 Under Tree                    36        
+High Wind                 Unknown                       15        
+High Wind                 Other                         8         
+High Wind                 Permanent Structure           5         
+High Wind                 In Water                      4         
+High Wind                 Mobile/Trailer Home           2         
+High Wind                 Heavy Equipment/Construction  2         
+High Wind                 Boating                       2         
+High Wind                 Golfing                       1         
+High Wind                 Camping                       1         
+High Wind                 Business                      1         
+High Wind                 Ball Field                    1         
+Hurricane (Typhoon)       Unknown                       99        
+Hurricane (Typhoon)       Permanent Home                94        
+Hurricane (Typhoon)       Outside/Open Areas            39        
+Hurricane (Typhoon)       Permanent Structure           20        
+Hurricane (Typhoon)       Under Tree                    7         
+Hurricane (Typhoon)       Vehicle/Towed Trailer         6         
+Hurricane (Typhoon)       Mobile/Trailer Home           6         
+Hurricane (Typhoon)       In Water                      5         
+Hurricane (Typhoon)       Long Span Roof                2         
+Hurricane (Typhoon)       School                        1         
+Hurricane (Typhoon)       Heavy Equipment/Construction  1         
+Hurricane (Typhoon)       Boating                       1         
+Ice Storm                 Vehicle/Towed Trailer         55        
+Ice Storm                 Unknown                       17        
+Ice Storm                 Outside/Open Areas            14        
+Ice Storm                 Permanent Home                13        
+Ice Storm                 Under Tree                    5         
+Ice Storm                 Mobile/Trailer Home           4         
+Ice Storm                 Boating                       2         
+Ice Storm                 Permanent Structure           1         
+Ice Storm                 Other                         1         
+Ice Storm                 Heavy Equipment/Construction  1         
+Lake-Effect Snow          Outside/Open Areas            16        
+Lake-Effect Snow          Vehicle/Towed Trailer         4         
+Lake-Effect Snow          Permanent Home                3         
+Lake-Effect Snow          Unknown                       1         
+Lake-Effect Snow          Permanent Structure           1         
+Lake-Effect Snow          Other                         1         
+Lakeshore Flood           In Water                      2         
+Lightning                 Outside/Open Areas            231       
+Lightning                 Under Tree                    110       
+Lightning                 Permanent Home                40        
+Lightning                 Boating                       26        
+Lightning                 In Water                      23        
+Lightning                 Unknown                       16        
+Lightning                 Heavy Equipment/Construction  15        
+Lightning                 Camping                       14        
+Lightning                 Vehicle/Towed Trailer         13        
+Lightning                 Ball Field                    12        
+Lightning                 Golfing                       11        
+Lightning                 Other                         5         
+Lightning                 Long Span Roof                5         
+Lightning                 Permanent Structure           4         
+Lightning                 Church                        2         
+Lightning                 Boat                          2         
+Lightning                 Telephone                     1         
+Lightning                 School                        1         
+Lightning                 Mobile/Trailer Home           1         
+Lightning                 Business                      1         
+Marine Dense Fog          Boating                       11        
+Marine Dense Fog          Unknown                       2         
+Marine High Wind          In Water                      3         
+Marine High Wind          Boating                       3         
+Marine High Wind          Other                         1         
+Marine Lightning          Outside/Open Areas            1         
+Marine Strong Wind        Boating                       36        
+Marine Strong Wind        In Water                      27        
+Marine Strong Wind        Unknown                       4         
+Marine Strong Wind        Other                         2         
+Marine Thunderstorm Wind  Boating                       22        
+Marine Thunderstorm Wind  Other                         14        
+Marine Thunderstorm Wind  In Water                      9         
+Marine Thunderstorm Wind  Outside/Open Areas            1         
+Marine Tropical Storm     In Water                      29        
+Rip Current               In Water                      970       
+Rip Current               Unknown                       10        
+Rip Current               Outside/Open Areas            5         
+Rip Current               Other                         4         
+Sleet                     Vehicle/Towed Trailer         4         
+Sneakerwave               In Water                      17        
+Sneakerwave               Other                         4         
+Sneakerwave               Outside/Open Areas            2         
+Storm Surge/Tide          In Water                      19        
+Storm Surge/Tide          Permanent Home                14        
+Storm Surge/Tide          Vehicle/Towed Trailer         5         
+Storm Surge/Tide          Unknown                       2         
+Storm Surge/Tide          Other                         1         
+Storm Surge/Tide          Boating                       1         
+Strong Wind               Vehicle/Towed Trailer         97        
+Strong Wind               Outside/Open Areas            51        
+Strong Wind               Under Tree                    32        
+Strong Wind               In Water                      30        
+Strong Wind               Boating                       26        
+Strong Wind               Permanent Home                18        
+Strong Wind               Mobile/Trailer Home           10        
+Strong Wind               Unknown                       5         
+Strong Wind               Other                         5         
+Strong Wind               Camping                       4         
+Strong Wind               Boat                          4         
+Strong Wind               Permanent Structure           3         
+Strong Wind               Business                      2         
+Strong Wind               Golfing                       1         
+Strong Wind               Ball Field                    1         
+Thunderstorm Wind         Vehicle/Towed Trailer         173       
+Thunderstorm Wind         Outside/Open Areas            78        
+Thunderstorm Wind         Mobile/Trailer Home           74        
+Thunderstorm Wind         Permanent Home                55        
+Thunderstorm Wind         Boating                       54        
+Thunderstorm Wind         Under Tree                    50        
+Thunderstorm Wind         Camping                       40        
+Thunderstorm Wind         In Water                      21        
+Thunderstorm Wind         Heavy Equipment/Construction  21        
+Thunderstorm Wind         Unknown                       17        
+Thunderstorm Wind         Permanent Structure           13        
+Thunderstorm Wind         Other                         12        
+Thunderstorm Wind         Business                      5         
+Thunderstorm Wind         School                        3         
+Thunderstorm Wind         Golfing                       3         
+Thunderstorm Wind         Long Span Roof                2         
+Tornado                   Mobile/Trailer Home           547       
+Tornado                   Permanent Home                536       
+Tornado                   Vehicle/Towed Trailer         120       
+Tornado                   Unknown                       103       
+Tornado                   Permanent Structure           100       
+Tornado                   Outside/Open Areas            35        
+Tornado                   Long Span Roof                29        
+Tornado                   Business                      23        
+Tornado                   Church                        19        
+Tornado                   School                        15        
+Tornado                   Other                         9         
+Tornado                   Under Tree                    4         
+Tornado                   Camping                       3         
+Tornado                   In Water                      1         
+Tropical Depression       Unknown                       6         
+Tropical Depression       Vehicle/Towed Trailer         1         
+Tropical Depression       In Water                      1         
+Tropical Storm            Vehicle/Towed Trailer         55        
+Tropical Storm            Permanent Home                46        
+Tropical Storm            Unknown                       43        
+Tropical Storm            In Water                      23        
+Tropical Storm            Outside/Open Areas            17        
+Tropical Storm            Boating                       16        
+Tropical Storm            Under Tree                    10        
+Tropical Storm            Permanent Structure           6         
+Tropical Storm            Mobile/Trailer Home           4         
+Tsunami                   Unknown                       21        
+Tsunami                   Outside/Open Areas            5         
+Tsunami                   Vehicle/Towed Trailer         3         
+Tsunami                   Permanent Structure           1         
+Tsunami                   Permanent Home                1         
+Tsunami                   Business                      1         
+Tsunami                   Boating                       1         
+Waterspout                Boating                       3         
+Wildfire                  Unknown                       238       
+Wildfire                  Outside/Open Areas            100       
+Wildfire                  Permanent Home                55        
+Wildfire                  Vehicle/Towed Trailer         48        
+Wildfire                  Mobile/Trailer Home           5         
+Wildfire                  Heavy Equipment/Construction  5         
+Wildfire                  Other                         4         
+Wildfire                  Under Tree                    3         
+Wildfire                  Permanent Structure           2         
+Winter Storm              Vehicle/Towed Trailer         239       
+Winter Storm              Outside/Open Areas            99        
+Winter Storm              Permanent Home                31        
+Winter Storm              Unknown                       9         
+Winter Storm              Mobile/Trailer Home           5         
+Winter Storm              In Water                      3         
+Winter Storm              Other                         2         
+Winter Storm              Under Tree                    1         
+Winter Storm              Permanent Structure           1         
+Winter Storm              Long Span Roof                1         
+Winter Storm              Camping                       1         
+Winter Weather            Vehicle/Towed Trailer         814       
+Winter Weather            Outside/Open Areas            83        
+Winter Weather            Unknown                       31        
+Winter Weather            Other                         15        
+Winter Weather            In Water                      6         
+Winter Weather            Permanent Home                2         
+Winter Weather            Under Tree                    1         
+Winter Weather            Permanent Structure           1         
+event_id  state       event_type_name      damage_property
+--------  ----------  -------------------  ---------------
+788675    CALIFORNIA  Wildfire             17000000000.0  
+720861    TEXAS       Flash Flood          10000000000.0  
+720871    TEXAS       Flash Flood          10000000000.0  
+720852    TEXAS       Flash Flood          8000000000.0   
+416942    NEW JERSEY  Coastal Flood        7500000000.0   
+728349    TEXAS       Flash Flood          7000000000.0   
+1058654   FLORIDA     Hurricane (Typhoon)  7000000000.0   
+789475    FLORIDA     Hurricane (Typhoon)  6000000000.0   
+917518    LOUISIANA   Hurricane (Typhoon)  6000000000.0   
+1118193   HAWAII      Wildfire             5500000000.0   
+416946    NEW JERSEY  Coastal Flood        5000000000.0   
+416948    NEW JERSEY  Coastal Flood        5000000000.0   
+136422    TEXAS       Storm Surge/Tide     4000000000.0   
+1120097   GUAM        Hurricane (Typhoon)  4000000000.0   
+136428    TEXAS       Storm Surge/Tide     3000000000.0   
+event_type_name           
+--------------------------
+Drought                   
+Funnel Cloud              
+Marine Hail               
+Marine Hurricane/Typhoon  
+Marine Tropical Depression
+Seiche                    
+Volcanic Ash              
+Volcanic Ashfall          
+event_type_name    fatalities
+-----------------  ----------
+Excessive Heat     2357      
+Heat               2129      
+Tornado            1544      
+Flash Flood        1259      
+Rip Current        989       
+Winter Weather     953       
+Thunderstorm Wind  621       
+Lightning          533       
+Flood              529       
+Cold/Wind Chill    487       
+Wildfire           460       
+Winter Storm       392       
+Avalanche          295       
+Strong Wind        289       
+High Wind          286       

@@ -1,0 +1,40 @@
+%% key columns only; erd_full.mmd has every column
+erDiagram
+    episodes    ||--o{ events     : "contains"
+    event_types ||--o{ events     : "classifies"
+    events      ||--o{ fatalities : "causes"
+
+    episodes {
+        INTEGER episode_id        PK
+        TEXT    episode_narrative
+    }
+
+    event_types {
+        INTEGER event_type_id     PK
+        TEXT    event_type_name
+    }
+
+    events {
+        INTEGER event_id          PK
+        INTEGER episode_id        FK
+        INTEGER event_type_id     FK
+        TEXT    state
+        TEXT    begin_date_time
+        TEXT    end_date_time
+        TEXT    cz_timezone
+        INTEGER utc_offset_hours
+        INTEGER injuries_direct
+        INTEGER injuries_indirect
+        REAL    damage_property
+        TEXT    event_narrative
+    }
+
+    fatalities {
+        INTEGER event_id          PK,FK
+        INTEGER fatality_id       PK
+        TEXT    fatality_type
+        TEXT    fatality_date
+        INTEGER fatality_age
+        TEXT    fatality_sex
+        TEXT    fatality_location
+    }
